@@ -2,32 +2,59 @@ import React from "react";
 
 export const Team = (props) => {
   return (
-    <div id="team" className="text-center">
+    <section id="team">
       <div className="container">
-        <div className="col-md-8 col-md-offset-2 section-title">
-          <h2>Meet the Team</h2>
+
+        <div className="section-title text-center">
+          <h2>Meet the Founder</h2>
+
           <p>
-            Hi! I’m Anshu Yadav, the founder and lead developer of MediVault. With a passion for technology and healthcare, I created MediVault to make managing and sharing medical records safe, simple, and smart. I believe everyone should have easy access to their health data — without hassle or risk.
-            I handle everything from coding and AI integration to ensuring your data is secure and your experience is seamless. Thank you for trusting MediVault with your health journey!.
+            Hi! I'm <strong>Shubham Garg</strong>, the founder and lead developer
+            of MediVault. My goal is to simplify healthcare record management by
+            building a secure, intelligent, and user-friendly platform that
+            helps individuals access and share their medical records with
+            confidence. Every feature in MediVault is designed with privacy,
+            simplicity, and real-world usability in mind.
           </p>
         </div>
-        <div id="row">
+
+        <div className="founder-card">
+
           {props.data
             ? props.data.map((d, i) => (
-                <div key={`${d.name}-${i}`} className="col-md-3 col-sm-6 team">
-                  <div className="thumbnail">
-                    {" "}
-                    <img src={d.img} alt="..." className="team-img" />
-                    <div className="caption">
-                      <h4>{d.name}</h4>
-                      <p>{d.job}</p>
-                    </div>
+                <div key={i} className="founder-content">
+
+                  <div className="founder-image">
+                    <img
+                      src={d.img}
+                      alt={d.name}
+                      className="team-img"
+                    />
                   </div>
+
+                  <div className="founder-info">
+
+                    <h3>{d.name}</h3>
+
+                    <span>{d.job}</span>
+
+                    <p>
+                      Passionate about full-stack development, artificial
+                      intelligence and Data-Science, I built MediVault to
+                      bridge the gap between healthcare and technology. My
+                      mission is to make managing medical records easier,
+                      smarter, and more secure for everyone.
+                    </p>
+
+                  </div>
+
                 </div>
               ))
-            : "loading"}
+            : "Loading..."}
+
         </div>
+
       </div>
-    </div>
+    </section>
   );
 };

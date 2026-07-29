@@ -52,47 +52,47 @@
   }
 ],
   "Testimonials": [
-    {
-      "img": "img/testimonials/01.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/02.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/03.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/04.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/05.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/06.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    }
-  ],
+  {
+    "img": "img/testimonials/01.jpg",
+    "text": "MediVault has made managing my family's medical reports incredibly easy. I no longer have to carry bulky files to every doctor's appointment.",
+    "name": "Priya Sharma"
+  },
+  {
+    "img": "img/testimonials/02.jpg",
+    "text": "The secure sharing feature is excellent. I simply send an access code to my doctor, and they can view my reports instantly without WhatsApp or email.",
+    "name": "Rahul Verma"
+  },
+  {
+    "img": "img/testimonials/03.jpg",
+    "text": "As a working professional, I appreciate having all my health records organized in one place. The platform is simple, fast, and reliable.",
+    "name": "Sneha Iyer"
+  },
+  {
+    "img": "img/testimonials/04.jpg",
+    "text": "The AI-powered report summaries helped me understand my blood test results before visiting my physician. It saved me a lot of confusion.",
+    "name": "Arjun Nair"
+  },
+  {
+    "img": "img/testimonials/05.jpg",
+    "text": "I uploaded reports for my parents, and now our entire family's medical history is securely stored and accessible whenever needed. Highly recommended.",
+    "name": "Neha Gupta"
+  },
+  {
+    "img": "img/testimonials/06.jpg",
+    "text": "The interface is clean and easy to use, even for someone who isn't very tech-savvy. Finding old prescriptions and lab reports takes just seconds.",
+    "name": "Vikram Singh"
+  }
+],
   "Team": [
     {
-      "img": "img/team/02.jpg",
-      "name": "Anshu Yadav",
+      "img": "img/team/professional photo.jpeg",
+      "name": "Shubham Garg",
       "job": "Founder and developer"
     }
   ],
   "Contact": {
-    "address": "BH-1, IIIT ALLAHABAD",
-    "phone": "+91 7033283209",
+    "address": "BML Munjal University",
+    "phone": "+91 8307698973",
     "email": "contact@MedVault.com",
     "facebook": "fb.com",
     "twitter": "twitter.com",

@@ -152,7 +152,7 @@ export const Contact = (props) => {
           <p>
             &copy; 2025 MedVault  by{" "}
             <a href="http://www.MedVault.com" rel="nofollow">
-              Anshu Yadav 
+              Shubham Garg 
             </a>
           </p>
         </div>
